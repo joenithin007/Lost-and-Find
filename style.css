@@ -1,0 +1,34 @@
+body {
+  font-family: Arial, sans-serif;
+  background: whitesmoke;
+  padding: 40px;
+}
+
+h2, h3 {
+  color: black;
+}
+
+input, select {
+  padding: 10px;
+  margin: 5px;
+  width: 200px;
+}
+
+button {
+  padding: 10px 20px;
+  background: burlywood;
+  color: black;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: blueviolet;
+}
+
+li {
+  background: white;
+  padding: 10px;
+  margin-bottom: 10px;
+  list-style: none;
+}

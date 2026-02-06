@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body onload="loadItems()">
+
+<h2>Post Lost / Found Item</h2>
+
+<input id="name" placeholder="Your Name">
+<input id="phone" placeholder="Phone">
+<input id="item" placeholder="Item">
+<select id="type">
+  <option>Lost</option>
+  <option>Found</option>
+</select>
+<input id="location" placeholder="Location">
+
+<button onclick="postItem()">Post</button>
+
+<h3>Items</h3>
+<ul id="items"></ul>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
